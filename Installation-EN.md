@@ -12,7 +12,9 @@ If a shop wants to send orders internationally this module is needed to add addi
 user and order data tables and admin interfaces. 
 Without this module international shipping will not generate appropriate PDF documents.
 
-## asign_
+## asign_yellowcube
+
+Integrates SOAP based Yellowcube API. Handle order and transfers it to the Yellowcube system.
 
 # Installation
 
@@ -25,5 +27,11 @@ Without this module international shipping will not generate appropriate PDF doc
 3. Login in your shop backend www.your-shop-is-awesome.com/admin with your Login Creditails.
 
 4. Check the modules menu point under Extensions / Modules.
-* Disable Invoice PDF (OXID Default Module)
-* 
+* Disable **Invoice PDF** (OXID Default Module)
+* Enable **A-Sign GmbH Invoice PDF**
+* (Optional) Enable **A-Sign GmbH Additional Fields for YC international shipping**
+* Enable **A-Sign GmbH Yellowcube**
+
+5. Setup is completed now. Please go to the **A-Sign GmbH Yellowcube** Modul into the Tab Settings.
+
+6. Copy the cert file in the [shop_dir]/cert/cert.pem folder.
